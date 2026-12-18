@@ -1,0 +1,64 @@
+{
+  "name": "native-credential-prompt",
+  "version": "0.1.0",
+  "description": "User-initiated desktop sign-in dialogs for Node.js CLIs, with optional OS keyring storage.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.mjs"
+    }
+  },
+  "main": "./index.mjs",
+  "types": "./index.d.ts",
+  "files": [
+    "index.mjs",
+    "index.d.ts",
+    "core.mjs",
+    "errors.mjs",
+    "keyring.mjs",
+    "windows.mjs",
+    "macos.mjs",
+    "linux.mjs",
+    "terminal.mjs",
+    "kde/CMakeLists.txt",
+    "kde/dialog.cpp",
+    "LINUX.md"
+  ],
+  "engines": {
+    "node": ">=22.16.0"
+  },
+  "scripts": {
+    "test": "node --test \"*.test.mjs\"",
+    "test:types": "tsc -p tsconfig.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sram1337/native-credential-prompt.git"
+  },
+  "author": "sram1337",
+  "license": "MIT",
+  "keywords": [
+    "credential-prompt",
+    "native-dialog",
+    "cli",
+    "windows",
+    "macos",
+    "linux",
+    "keyring"
+  ],
+  "dependencies": {
+    "koffi": "3.5.1"
+  },
+  "peerDependencies": {
+    "@napi-rs/keyring": "^2.1.3"
+  },
+  "peerDependenciesMeta": {
+    "@napi-rs/keyring": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}
